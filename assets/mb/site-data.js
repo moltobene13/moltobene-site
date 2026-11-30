@@ -2111,9 +2111,8 @@ window.MB={
     "models/ambre/cast-03.jpg",
     "models/ambre/pb-01.jpg",
     "models/ambre/pb-02.jpg",
-    "models/ambre/pb-03.jpg",
-    "models/ambre/pb-04.jpg",
-    "models/ambre/cast-04.jpg"
+    "models/ambre/cast-04.jpg",
+    "models/ambre/pb-04.jpg"
    ],
    "film": "models/ambre/film-01.mp4"
   },
