@@ -2224,10 +2224,9 @@ window.MB={
     "models/alba/cast-03.jpg",
     "models/alba/pb-01.jpg",
     "models/alba/pb-02.jpg",
-    "models/alba/pb-03.jpg",
+    "models/alba/cast-04.jpg",
     "models/alba/pb-04.jpg",
-    "models/alba/pb-05.jpg",
-    "models/alba/cast-04.jpg"
+    "models/alba/pb-05.jpg"
    ]
   },
   {
