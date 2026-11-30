@@ -1518,7 +1518,8 @@ window.MB={
     "models/awa/cast-07.jpg",
     "models/awa/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/awa/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1538,7 +1539,8 @@ window.MB={
     "models/ezra/cast-08-pfc.jpg",
     "models/ezra/cast-07-pfc.jpg",
     "models/ezra/cast-08-polo.jpg"
-   ]
+   ],
+   "film": "models/ezra/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1559,7 +1561,8 @@ window.MB={
     "models/sami/cast-07.jpg",
     "models/sami/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/sami/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1580,7 +1583,8 @@ window.MB={
     "models/mame/cast-07.jpg",
     "models/mame/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/mame/film-01.mp4"
   },
   {
    "cat": "duo",
@@ -1606,7 +1610,8 @@ window.MB={
     "models/jalen-imani/cast-06.jpg",
     "models/jalen-imani/cast-07.jpg",
     "models/jalen-imani/cast-08.jpg"
-   ]
+   ],
+   "film": "models/jalen-imani/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1621,12 +1626,16 @@ window.MB={
     "models/astrid/cast-01.jpg",
     "models/astrid/cast-02.jpg",
     "models/astrid/cast-03.jpg",
+    "models/astrid/pb-01.jpg",
+    "models/astrid/pb-02.jpg",
+    "models/astrid/pb-03.jpg",
     "models/astrid/cast-08-pbb.jpg",
     "models/astrid/cast-04.jpg",
     "models/astrid/cast-05.jpg",
     "models/astrid/cast-06.jpg",
     "models/astrid/cast-07.jpg"
-   ]
+   ],
+   "film": "models/astrid/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1647,7 +1656,8 @@ window.MB={
     "models/idir/cast-07.jpg",
     "models/idir/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/idir/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1668,7 +1678,8 @@ window.MB={
     "models/milena/camp/shot-02.jpg",
     "models/milena/camp/shot-03.jpg",
     "models/milena/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/milena/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1688,7 +1699,8 @@ window.MB={
     "models/lars/camp/shot-02.jpg",
     "models/lars/camp/shot-03.jpg",
     "models/lars/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/lars/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1709,7 +1721,8 @@ window.MB={
     "models/anjali/cast-07.jpg",
     "models/anjali/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/anjali/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1729,7 +1742,8 @@ window.MB={
     "models/colin/camp/shot-02.jpg",
     "models/colin/camp/shot-03.jpg",
     "models/colin/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/colin/film-01.mp4"
   },
   {
    "cat": "enfant",
@@ -1744,8 +1758,16 @@ window.MB={
     "models/lou/cast-01.jpg",
     "models/lou/cast-02.jpg",
     "models/lou/cast-03.jpg",
+    "models/lou/pb-01.jpg",
+    "models/lou/pb-02.jpg",
+    "models/lou/pb-03.jpg",
+    "models/lou/pb-04.jpg",
+    "models/lou/pb-05.jpg",
+    "models/lou/pb-06.jpg",
+    "models/lou/pb-07.jpg",
     "models/lou/cast-04.jpg"
-   ]
+   ],
+   "film": "models/lou/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1769,7 +1791,8 @@ window.MB={
     "models/imani/cast-06.jpg",
     "models/imani/cast-07.jpg",
     "models/imani/cast-08.jpg"
-   ]
+   ],
+   "film": "models/imani/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1791,7 +1814,8 @@ window.MB={
     "models/paul/cast-06.jpg?v=20261015c",
     "models/paul/cast-07.jpg?v=20261015c",
     "models/paul/cast-08.jpg?v=20261015c"
-   ]
+   ],
+   "film": "models/paul/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1811,7 +1835,8 @@ window.MB={
     "models/freja/cast-06.jpg",
     "models/freja/cast-07.jpg",
     "models/freja/cast-08-mpg.jpg"
-   ]
+   ],
+   "film": "models/freja/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1832,7 +1857,8 @@ window.MB={
     "models/elio/cast-07.jpg",
     "models/elio/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/elio/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1853,7 +1879,8 @@ window.MB={
     "models/leila/cast-07.jpg",
     "models/leila/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/leila/film-01.mp4"
   },
   {
    "cat": "enfant",
@@ -1871,7 +1898,8 @@ window.MB={
     "models/gabin/pfc-noel-01.jpg",
     "models/gabin/pfc-noel-02.jpg",
     "models/gabin/cast-04.jpg"
-   ]
+   ],
+   "film": "models/gabin/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1889,7 +1917,8 @@ window.MB={
     "models/livia/cast-04.jpg",
     "models/livia/cast-05.jpg",
     "models/livia/cast-06.jpg"
-   ]
+   ],
+   "film": "models/livia/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1909,7 +1938,8 @@ window.MB={
     "models/mike/camp/shot-02.jpg",
     "models/mike/camp/shot-03.jpg",
     "models/mike/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/mike/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1928,7 +1958,8 @@ window.MB={
     "models/sienna/camp/shot-02.jpg",
     "models/sienna/camp/shot-03.jpg",
     "models/sienna/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/sienna/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -1949,7 +1980,8 @@ window.MB={
     "models/ren/cast-07.jpg",
     "models/ren/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/ren/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1969,7 +2001,8 @@ window.MB={
     "models/olia/camp/shot-02.jpg",
     "models/olia/camp/shot-03.jpg",
     "models/olia/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/olia/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -1990,7 +2023,8 @@ window.MB={
     "models/diane/cast-07.jpg",
     "models/diane/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/diane/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -2005,13 +2039,16 @@ window.MB={
     "models/zane/cast-01.jpg",
     "models/zane/cast-02.jpg",
     "models/zane/cast-03.jpg",
+    "models/zane/pb-01.jpg",
+    "models/zane/pb-02.jpg",
     "models/zane/mb80-05.jpg",
     "models/zane/mb80-06.jpg",
     "models/zane/mb80-07.jpg",
     "models/zane/mb80-08.jpg",
     "models/zane/cast-04.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/zane/film-01.mp4"
   },
   {
    "cat": "enfant",
@@ -2026,8 +2063,13 @@ window.MB={
     "models/nolan/cast-01.jpg",
     "models/nolan/cast-02.jpg",
     "models/nolan/cast-03.jpg",
+    "models/nolan/pb-01.jpg",
+    "models/nolan/pb-02.jpg",
+    "models/nolan/pb-03.jpg",
+    "models/nolan/pb-04.jpg",
     "models/nolan/cast-04.jpg"
-   ]
+   ],
+   "film": "models/nolan/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -2042,12 +2084,17 @@ window.MB={
     "models/pescador/cast-01.jpg",
     "models/pescador/cast-02.jpg",
     "models/pescador/cast-03.jpg",
+    "models/pescador/pb-01.jpg",
+    "models/pescador/pb-02.jpg",
+    "models/pescador/pb-03.jpg",
+    "models/pescador/pb-04.jpg",
     "models/pescador/cast-04.jpg",
     "models/pescador/cast-05.jpg",
     "models/pescador/cast-06.jpg",
     "models/pescador/cast-07.jpg",
     "models/pescador/cast-08.jpg"
-   ]
+   ],
+   "film": "models/pescador/film-01.mp4"
   },
   {
    "cat": "enfant",
@@ -2062,8 +2109,13 @@ window.MB={
     "models/ambre/cast-01.jpg",
     "models/ambre/cast-02.jpg",
     "models/ambre/cast-03.jpg",
+    "models/ambre/pb-01.jpg",
+    "models/ambre/pb-02.jpg",
+    "models/ambre/pb-03.jpg",
+    "models/ambre/pb-04.jpg",
     "models/ambre/cast-04.jpg"
-   ]
+   ],
+   "film": "models/ambre/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -2087,7 +2139,8 @@ window.MB={
     "models/jalen/cast-06.jpg",
     "models/jalen/cast-07.jpg",
     "models/jalen/cast-08.jpg"
-   ]
+   ],
+   "film": "models/jalen/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -2108,7 +2161,8 @@ window.MB={
     "models/joaquin/cast-07.jpg",
     "models/joaquin/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/joaquin/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -2123,6 +2177,12 @@ window.MB={
     "models/laura/cast-02.jpg",
     "models/laura/cast-07.jpg",
     "models/laura/cast-04.jpg",
+    "models/laura/pb-01.jpg",
+    "models/laura/pb-02.jpg",
+    "models/laura/pb-03.jpg",
+    "models/laura/pb-04.jpg",
+    "models/laura/pb-05.jpg",
+    "models/laura/pb-06.jpg",
     "models/laura/cast-05.jpg",
     "models/laura/cast-06.jpg"
    ]
@@ -2140,12 +2200,16 @@ window.MB={
     "models/nate/cast-01.jpg",
     "models/nate/cast-02.jpg",
     "models/nate/cast-03.jpg",
+    "models/nate/pb-01.jpg",
+    "models/nate/pb-02.jpg",
+    "models/nate/pb-03.jpg",
     "models/nate/cast-04.jpg",
     "models/nate/cast-05.jpg",
     "models/nate/cast-06.jpg",
     "models/nate/cast-07.jpg",
     "models/nate/cast-08.jpg"
-   ]
+   ],
+   "film": "models/nate/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -2160,6 +2224,11 @@ window.MB={
     "models/alba/cast-01.jpg",
     "models/alba/cast-02.jpg",
     "models/alba/cast-03.jpg",
+    "models/alba/pb-01.jpg",
+    "models/alba/pb-02.jpg",
+    "models/alba/pb-03.jpg",
+    "models/alba/pb-04.jpg",
+    "models/alba/pb-05.jpg",
     "models/alba/cast-04.jpg"
    ]
   },
@@ -2176,8 +2245,15 @@ window.MB={
     "models/raya/cast-01.jpg",
     "models/raya/cast-02.jpg",
     "models/raya/cast-03.jpg",
+    "models/raya/pb-01.jpg",
+    "models/raya/pb-02.jpg",
+    "models/raya/pb-03.jpg",
+    "models/raya/pb-04.jpg",
+    "models/raya/pb-05.jpg",
+    "models/raya/pb-06.jpg",
     "models/raya/cast-04.jpg"
-   ]
+   ],
+   "film": "models/raya/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -2198,7 +2274,8 @@ window.MB={
     "models/zoya/cast-07.jpg",
     "models/zoya/cast-08.jpg"
    ],
-   "new": true
+   "new": true,
+   "film": "models/zoya/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -2218,7 +2295,8 @@ window.MB={
     "models/aria/camp/shot-02.jpg",
     "models/aria/camp/shot-03.jpg",
     "models/aria/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/aria/film-01.mp4"
   },
   {
    "cat": "homme",
@@ -2238,7 +2316,8 @@ window.MB={
     "models/idris/camp/shot-02.jpg",
     "models/idris/camp/shot-03-pfc.jpg",
     "models/idris/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/idris/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -2258,7 +2337,8 @@ window.MB={
     "models/maria/camp/shot-02.jpg",
     "models/maria/camp/shot-03.jpg",
     "models/maria/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/maria/film-01.mp4"
   },
   {
    "cat": "enfant",
@@ -2273,8 +2353,14 @@ window.MB={
     "models/matteo/cast-01.jpg",
     "models/matteo/cast-02.jpg",
     "models/matteo/cast-03.jpg",
+    "models/matteo/pb-01.jpg",
+    "models/matteo/pb-02.jpg",
+    "models/matteo/pb-03.jpg",
+    "models/matteo/pb-04.jpg",
+    "models/matteo/pb-05.jpg",
     "models/matteo/cast-04.jpg"
-   ]
+   ],
+   "film": "models/matteo/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -2289,12 +2375,21 @@ window.MB={
     "models/sophia/cast-01.jpg",
     "models/sophia/cast-02.jpg",
     "models/sophia/cast-03.jpg",
+    "models/sophia/pb-01.jpg",
+    "models/sophia/pb-02.jpg",
+    "models/sophia/pb-03.jpg",
+    "models/sophia/pb-04.jpg",
+    "models/sophia/pb-05.jpg",
+    "models/sophia/pb-06.jpg",
+    "models/sophia/pb-07.jpg",
+    "models/sophia/pb-08.jpg",
     "models/sophia/cast-04.jpg",
     "models/sophia/cast-05.jpg",
     "models/sophia/cast-06.jpg",
     "models/sophia/cast-07.jpg",
     "models/sophia/cast-08.jpg"
-   ]
+   ],
+   "film": "models/sophia/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -2313,7 +2408,8 @@ window.MB={
     "models/sara/camp/shot-02.jpg",
     "models/sara/camp/shot-03.jpg",
     "models/sara/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/sara/film-01.mp4"
   },
   {
    "cat": "femme",
@@ -2333,7 +2429,8 @@ window.MB={
     "models/naomi/camp/shot-02.jpg",
     "models/naomi/camp/shot-03.jpg",
     "models/naomi/camp/shot-04.jpg"
-   ]
+   ],
+   "film": "models/naomi/film-01.mp4"
   }
  ]
 };

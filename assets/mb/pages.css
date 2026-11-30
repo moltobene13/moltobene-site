@@ -91,6 +91,8 @@
 .book figure:nth-child(4n+4){margin-top:6vh}
 .book .media{cursor:zoom-in}
 .book .media img{height:auto}
+.book .film .media{cursor:default}
+.book .film video{display:block;width:100%;height:auto}
 @media(max-width:860px){.book{grid-template-columns:1fr 1fr}.book figure:nth-child(n){margin-top:0}.book figure:nth-child(even){margin-top:40px}}
 .more{padding:110px var(--gut);border-top:1px solid var(--line)}
 .more-h{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:34px}
