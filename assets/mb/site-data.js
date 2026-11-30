@@ -2131,12 +2131,11 @@ window.MB={
     "models/jalen/cast-03.jpg",
     "models/jalen/cast-04.jpg",
     "carhartt/carhartt-06.jpg",
-    "carhartt/carhartt-08.jpg",
+    "models/jalen/cast-07.jpg",
     "carhartt/carhartt-02.jpg",
     "pfc/pfc-sup-01.jpg",
     "models/jalen/cast-05.jpg",
     "models/jalen/cast-06.jpg",
-    "models/jalen/cast-07.jpg",
     "models/jalen/cast-08.jpg"
    ],
    "film": "models/jalen/film-01.mp4"
