@@ -2244,7 +2244,7 @@ window.MB={
     "models/raya/cast-03.jpg",
     "models/raya/pb-01.jpg",
     "models/raya/pb-02.jpg",
-    "models/raya/pb-03.jpg",
+    "models/raya/cast-05.jpg",
     "models/raya/pb-04.jpg",
     "models/raya/pb-05.jpg",
     "models/raya/pb-06.jpg",
