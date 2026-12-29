@@ -2,3 +2,7 @@
 # Les fichiers réellement présents sont servis avant toute règle de ce
 # fichier : cette ligne ne concerne donc que les chemins introuvables.
 /assets/*   /404.html   404
+
+# Daphne a été renommée Brune : les liens déjà partagés suivent.
+/modele/daphne        /modele/brune   301
+/modele/daphne.html   /modele/brune   301
