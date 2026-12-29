@@ -1543,6 +1543,27 @@ window.MB={
    "film": "models/ezra/film-01.mp4"
   },
   {
+   "cat": "enfant",
+   "slug": "ama",
+   "img": "model-ama.jpg",
+   "cover": "models/ama/cast-01.jpg",
+   "name": "Ama",
+   "tag": "Malice douce",
+   "type": "Mannequin numérique enfant",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/ama/cast-01.jpg",
+    "models/ama/cast-02.jpg",
+    "models/ama/cast-03.jpg",
+    "models/ama/cast-04.jpg",
+    "models/ama/cast-05.jpg",
+    "models/ama/cast-06.jpg",
+    "models/ama/cast-07.jpg",
+    "models/ama/cast-08.jpg"
+   ],
+   "new": true
+  },
+  {
    "cat": "homme",
    "slug": "sami",
    "img": "model-sami.jpg",
@@ -1557,12 +1578,33 @@ window.MB={
     "models/sami/cast-03.jpg",
     "models/sami/cast-04.jpg",
     "models/sami/cast-05.jpg",
-    "models/sami/cast-06.jpg",
+    "models/sami/cast-06-garage.jpg",
     "models/sami/cast-07.jpg",
     "models/sami/cast-08.jpg"
    ],
    "new": true,
    "film": "models/sami/film-01.mp4"
+  },
+  {
+   "cat": "enfant",
+   "slug": "margot",
+   "img": "model-margot.jpg",
+   "cover": "models/margot/cast-01.jpg",
+   "name": "Margot",
+   "tag": "Roux flamboyant",
+   "type": "Mannequin numérique ado",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/margot/cast-01.jpg",
+    "models/margot/cast-02.jpg",
+    "models/margot/cast-03.jpg",
+    "models/margot/cast-04.jpg",
+    "models/margot/cast-05.jpg",
+    "models/margot/cast-06.jpg",
+    "models/margot/cast-07.jpg",
+    "models/margot/cast-08.jpg"
+   ],
+   "new": true
   },
   {
    "cat": "femme",
@@ -1680,6 +1722,27 @@ window.MB={
     "models/milena/camp/shot-04.jpg"
    ],
    "film": "models/milena/film-01.mp4"
+  },
+  {
+   "cat": "enfant",
+   "slug": "hugo",
+   "img": "model-hugo.jpg",
+   "cover": "models/hugo/cast-01.jpg",
+   "name": "Hugo",
+   "tag": "Mèches châtain",
+   "type": "Mannequin numérique ado",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/hugo/cast-01.jpg",
+    "models/hugo/cast-02.jpg",
+    "models/hugo/cast-03.jpg",
+    "models/hugo/cast-04.jpg",
+    "models/hugo/cast-05.jpg",
+    "models/hugo/cast-06.jpg",
+    "models/hugo/cast-07.jpg",
+    "models/hugo/cast-08.jpg"
+   ],
+   "new": true
   },
   {
    "cat": "homme",
@@ -1818,6 +1881,27 @@ window.MB={
    "film": "models/paul/film-01.mp4"
   },
   {
+   "cat": "enfant",
+   "slug": "daphne",
+   "img": "model-daphne.jpg",
+   "cover": "models/daphne/cast-01.jpg",
+   "name": "Daphne",
+   "tag": "Regard sombre",
+   "type": "Mannequin numérique ado",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/daphne/cast-01.jpg",
+    "models/daphne/cast-02.jpg",
+    "models/daphne/cast-03.jpg",
+    "models/daphne/cast-04.jpg",
+    "models/daphne/cast-05.jpg",
+    "models/daphne/cast-06.jpg",
+    "models/daphne/cast-07.jpg",
+    "models/daphne/cast-08.jpg"
+   ],
+   "new": true
+  },
+  {
    "cat": "femme",
    "slug": "freja",
    "img": "model-freja.jpg",
@@ -1837,6 +1921,27 @@ window.MB={
     "models/freja/cast-08-mpg.jpg"
    ],
    "film": "models/freja/film-01.mp4"
+  },
+  {
+   "cat": "enfant",
+   "slug": "ilyes",
+   "img": "model-ilyes.jpg",
+   "cover": "models/ilyes/cast-01.jpg",
+   "name": "Ilyes",
+   "tag": "Boucles courtes",
+   "type": "Mannequin numérique enfant",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/ilyes/cast-01.jpg",
+    "models/ilyes/cast-02.jpg",
+    "models/ilyes/cast-03.jpg",
+    "models/ilyes/cast-04.jpg",
+    "models/ilyes/cast-05.jpg",
+    "models/ilyes/cast-06.jpg",
+    "models/ilyes/cast-07.jpg",
+    "models/ilyes/cast-08.jpg"
+   ],
+   "new": true
   },
   {
    "cat": "homme",
@@ -1984,6 +2089,27 @@ window.MB={
    "film": "models/ren/film-01.mp4"
   },
   {
+   "cat": "enfant",
+   "slug": "romane",
+   "img": "model-romane.jpg",
+   "cover": "models/romane/cast-01.jpg",
+   "name": "Romane",
+   "tag": "Cuivre lisse",
+   "type": "Mannequin numérique ado",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/romane/cast-01.jpg",
+    "models/romane/cast-02.jpg",
+    "models/romane/cast-03.jpg",
+    "models/romane/cast-04.jpg",
+    "models/romane/cast-05.jpg",
+    "models/romane/cast-06.jpg",
+    "models/romane/cast-07.jpg",
+    "models/romane/cast-08.jpg"
+   ],
+   "new": true
+  },
+  {
    "cat": "femme",
    "slug": "olia",
    "img": "model-olia.jpg",
@@ -2025,6 +2151,27 @@ window.MB={
    ],
    "new": true,
    "film": "models/diane/film-01.mp4"
+  },
+  {
+   "cat": "enfant",
+   "slug": "thao",
+   "img": "model-thao.jpg",
+   "cover": "models/thao/cast-01.jpg",
+   "name": "Thao",
+   "tag": "Queue haute",
+   "type": "Mannequin numérique ado",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/thao/cast-01.jpg",
+    "models/thao/cast-02.jpg",
+    "models/thao/cast-03.jpg",
+    "models/thao/cast-04.jpg",
+    "models/thao/cast-05.jpg",
+    "models/thao/cast-06.jpg",
+    "models/thao/cast-07.jpg",
+    "models/thao/cast-08.jpg"
+   ],
+   "new": true
   },
   {
    "cat": "homme",
@@ -2139,6 +2286,27 @@ window.MB={
     "models/jalen/cast-08.jpg"
    ],
    "film": "models/jalen/film-01.mp4"
+  },
+  {
+   "cat": "enfant",
+   "slug": "elsa",
+   "img": "model-elsa.jpg",
+   "cover": "models/elsa/cast-01.jpg",
+   "name": "Elsa",
+   "tag": "Noir de jais",
+   "type": "Mannequin numérique ado",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/elsa/cast-01.jpg",
+    "models/elsa/cast-02.jpg",
+    "models/elsa/cast-03.jpg",
+    "models/elsa/cast-04.jpg",
+    "models/elsa/cast-05.jpg",
+    "models/elsa/cast-06.jpg",
+    "models/elsa/cast-07.jpg",
+    "models/elsa/cast-08.jpg"
+   ],
+   "new": true
   },
   {
    "cat": "homme",
@@ -2296,6 +2464,27 @@ window.MB={
    "film": "models/aria/film-01.mp4"
   },
   {
+   "cat": "enfant",
+   "slug": "selma",
+   "img": "model-selma.jpg",
+   "cover": "models/selma/cast-01.jpg",
+   "name": "Selma",
+   "tag": "Sourire plein vent",
+   "type": "Mannequin numérique ado",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/selma/cast-01.jpg",
+    "models/selma/cast-02.jpg",
+    "models/selma/cast-03.jpg",
+    "models/selma/cast-04.jpg",
+    "models/selma/cast-05.jpg",
+    "models/selma/cast-06.jpg",
+    "models/selma/cast-07.jpg",
+    "models/selma/cast-08.jpg"
+   ],
+   "new": true
+  },
+  {
    "cat": "homme",
    "slug": "idris",
    "img": "model-idris.jpg",
@@ -2387,6 +2576,27 @@ window.MB={
     "models/sophia/cast-08.jpg"
    ],
    "film": "models/sophia/film-03.mp4"
+  },
+  {
+   "cat": "enfant",
+   "slug": "nina",
+   "img": "model-nina.jpg",
+   "cover": "models/nina/cast-01.jpg",
+   "name": "Nina",
+   "tag": "Boucles brunes",
+   "type": "Mannequin numérique ado",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/nina/cast-01.jpg",
+    "models/nina/cast-02.jpg",
+    "models/nina/cast-03.jpg",
+    "models/nina/cast-04.jpg",
+    "models/nina/cast-05.jpg",
+    "models/nina/cast-06.jpg",
+    "models/nina/cast-07.jpg",
+    "models/nina/cast-08.jpg"
+   ],
+   "new": true
   },
   {
    "cat": "femme",
