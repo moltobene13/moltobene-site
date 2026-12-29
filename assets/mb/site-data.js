@@ -1586,27 +1586,6 @@ window.MB={
    "film": "models/sami/film-01.mp4"
   },
   {
-   "cat": "enfant",
-   "slug": "margot",
-   "img": "model-margot.jpg",
-   "cover": "models/margot/cast-01.jpg",
-   "name": "Margot",
-   "tag": "Roux flamboyant",
-   "type": "Mannequin numérique ado",
-   "statut": "Exclusif · cessible",
-   "media": [
-    "models/margot/cast-01.jpg",
-    "models/margot/cast-02.jpg",
-    "models/margot/cast-03.jpg",
-    "models/margot/cast-04.jpg",
-    "models/margot/cast-05.jpg",
-    "models/margot/cast-06.jpg",
-    "models/margot/cast-07.jpg",
-    "models/margot/cast-08.jpg"
-   ],
-   "new": true
-  },
-  {
    "cat": "femme",
    "slug": "mame",
    "img": "model-mame.jpg",
