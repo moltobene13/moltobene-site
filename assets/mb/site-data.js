@@ -1748,6 +1748,27 @@ window.MB={
    "film": "models/lars/film-01.mp4"
   },
   {
+   "cat": "duo",
+   "slug": "brune-nina",
+   "img": "model-brune-nina.jpg",
+   "cover": "models/brune-nina/cast-01.jpg",
+   "name": "Brune & Nina",
+   "tag": "Duo de sœurs",
+   "type": "Duo numérique",
+   "statut": "Exclusif · cessible",
+   "media": [
+    "models/brune-nina/cast-01.jpg",
+    "models/brune-nina/cast-02.jpg",
+    "models/brune-nina/cast-03.jpg",
+    "models/brune-nina/cast-04.jpg",
+    "models/brune-nina/cast-05.jpg",
+    "models/brune-nina/cast-06.jpg",
+    "models/brune-nina/cast-07.jpg",
+    "models/brune-nina/cast-08.jpg"
+   ],
+   "new": true
+  },
+  {
    "cat": "femme",
    "slug": "anjali",
    "img": "model-anjali.jpg",
