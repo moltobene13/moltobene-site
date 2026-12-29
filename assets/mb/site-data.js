@@ -1587,6 +1587,7 @@ window.MB={
   },
   {
    "cat": "femme",
+   "senior": true,
    "slug": "mame",
    "img": "model-mame.jpg",
    "cover": "models/mame/cast-01.jpg",
@@ -1705,7 +1706,7 @@ window.MB={
    "film": "models/milena/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "hugo",
    "img": "model-hugo.jpg",
    "cover": "models/hugo/cast-01.jpg",
@@ -1862,13 +1863,13 @@ window.MB={
    "film": "models/paul/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "femme",
    "slug": "brune",
    "img": "model-brune.jpg",
    "cover": "models/brune/cast-01.jpg",
    "name": "Brune",
    "tag": "Regard sombre",
-   "type": "Mannequin numérique ado",
+   "type": "Mannequin numérique",
    "statut": "Exclusif · cessible",
    "media": [
     "models/brune/cast-01.jpg",
@@ -1926,6 +1927,7 @@ window.MB={
   },
   {
    "cat": "homme",
+   "senior": true,
    "slug": "elio",
    "img": "model-elio.jpg",
    "cover": "models/elio/cast-01.jpg",
@@ -2074,7 +2076,7 @@ window.MB={
    "film": "models/ren/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "romane",
    "img": "model-romane.jpg",
    "cover": "models/romane/cast-01.jpg",
@@ -2138,7 +2140,7 @@ window.MB={
    "film": "models/diane/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "thao",
    "img": "model-thao.jpg",
    "cover": "models/thao/cast-01.jpg",
@@ -2183,13 +2185,13 @@ window.MB={
    "film": "models/zane/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "nolan",
    "img": "model-nolan.jpg",
    "cover": "models/nolan/cast-02.jpg",
    "name": "Nolan",
    "tag": "Sourire timide",
-   "type": "Mannequin numérique enfant",
+   "type": "Mannequin numérique ado",
    "statut": "Exclusif · cessible",
    "media": [
     "models/nolan/cast-01.jpg",
@@ -2205,6 +2207,7 @@ window.MB={
   },
   {
    "cat": "homme",
+   "senior": true,
    "slug": "pescador",
    "img": "model-pescador-portrait.jpg",
    "cover": "models/pescador/cast-04.jpg",
@@ -2229,13 +2232,13 @@ window.MB={
    "film": "models/pescador/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "ambre",
    "img": "model-ambre.jpg",
    "cover": "models/ambre/cast-02.jpg",
    "name": "Ambre",
    "tag": "Blond miel",
-   "type": "Mannequin numérique enfant",
+   "type": "Mannequin numérique ado",
    "statut": "Exclusif · cessible",
    "media": [
     "models/ambre/cast-01.jpg",
@@ -2273,7 +2276,7 @@ window.MB={
    "film": "models/jalen/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "elsa",
    "img": "model-elsa.jpg",
    "cover": "models/elsa/cast-01.jpg",
@@ -2451,7 +2454,7 @@ window.MB={
    "film": "models/aria/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "selma",
    "img": "model-selma.jpg",
    "cover": "models/selma/cast-01.jpg",
@@ -2514,13 +2517,13 @@ window.MB={
    "film": "models/maria/film-01.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "matteo",
    "img": "model-matteo.jpg",
    "cover": "models/matteo/cast-02.jpg",
    "name": "Matteo",
    "tag": "Rire franc",
-   "type": "Mannequin numérique enfant",
+   "type": "Mannequin numérique ado",
    "statut": "Exclusif · cessible",
    "media": [
     "models/matteo/cast-01.jpg",
@@ -2565,7 +2568,7 @@ window.MB={
    "film": "models/sophia/film-03.mp4"
   },
   {
-   "cat": "enfant",
+   "cat": "ado",
    "slug": "nina",
    "img": "model-nina.jpg",
    "cover": "models/nina/cast-01.jpg",

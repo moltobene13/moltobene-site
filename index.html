@@ -36,7 +36,7 @@
 <link rel="canonical" href="https://moltobene.ai/">
 <link rel="preload" as="image" href="/assets/reel/pfc-maillots.jpg?v=5" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/mb/mb.css?v=63">
+<link rel="stylesheet" href="/assets/mb/mb.css?v=64">
 <script>try{var n=performance.getEntriesByType('navigation')[0];if(sessionStorage.getItem('mb-go')||(n&&n.type==='back_forward'))document.documentElement.classList.add('no-loader')}catch(e){}</script>
 <style>.no-loader #loader{display:none}</style>
 <style>
@@ -515,7 +515,7 @@
       <div class="eyebrow" style="margin-bottom:20px">03 · Notre casting</div>
       <h2 class="wide"><span class="line-mask"><span>Des visages</span></span><span class="line-mask"><span>qui n'existent <span class="serif">pas.</span></span></span></h2>
     </div>
-    <div class="lead fade"><p class="serif sub">Et qui portent vos couleurs, votre identité de marque.</p><p>Femmes, hommes, enfants. Joueurs, supporters, égéries : un casting de mannequins numériques, cohérents d'une campagne à l'autre, <strong>sans agence, sans planning, sans droits à renégocier.</strong></p></div>
+    <div class="lead fade"><p class="serif sub">Et qui portent vos couleurs, votre identité de marque.</p><p>Femmes, hommes, adolescents, enfants, seniors. Joueurs, supporters, égéries : un casting de mannequins numériques, cohérents d'une campagne à l'autre, <strong>sans agence, sans planning, sans droits à renégocier.</strong></p></div>
   </div>
   <div class="acc" id="acc"></div>
   <div class="cast-cats mono" id="cats"></div>
@@ -651,8 +651,8 @@
 <div class="rail" id="rail"><span class="n"><div id="rn-list"></div></span><span class="bar"><i id="rbar"></i></span></div>
 
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="/assets/mb/site-data.js?v=63"></script>
-<script src="/assets/mb/mb.js?v=63"></script>
+<script src="/assets/mb/site-data.js?v=64"></script>
+<script src="/assets/mb/mb.js?v=64"></script>
 <script>
 const $ = s => document.querySelector(s);
 
@@ -819,8 +819,8 @@ const $ = s => document.querySelector(s);
   acc.addEventListener('click',e=>{const a=e.target.closest('a'); if(!a) return;
     if(!a.classList.contains('act') || Date.now()-a._t<700){ e.preventDefault(); e.stopPropagation(); open(a); a._t=Date.now()-400; /* un second clic, même rapide (>300 ms), ouvrira la fiche */ }
   });
-  const c={femme:'Femmes',homme:'Hommes',enfant:'Enfants',duo:'Duo'};
-  $('#cats').innerHTML=Object.entries(c).map(([k,l])=>`<a href="/modeles.html?cat=${k}"><span>${l}</span><span>${String(MB.models.filter(m=>m.cat===k).length).padStart(2,'0')}</span></a>`).join('')+`<a href="/modeles.html"><span>Tout le casting</span><span>→</span></a>`;
+  const c={femme:'Femmes',homme:'Hommes',ado:'Adolescents',enfant:'Enfants',senior:'Seniors',duo:'Duo'};
+  $('#cats').innerHTML=Object.entries(c).map(([k,l])=>`<a href="/modeles.html?cat=${k}"><span>${l}</span><span>${String(MB.models.filter(m=>m.cat===k||(k==='senior'&&m.senior)).length).padStart(2,'0')}</span></a>`).join('')+`<a href="/modeles.html"><span>Tout le casting</span><span>→</span></a>`;
 })();
 
 /* ── INDEX typographique + image flottante ── */
