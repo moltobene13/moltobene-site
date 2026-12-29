@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/mb/mb.css?v=59">
+<link rel="stylesheet" href="/assets/mb/mb.css?v=60">
 <style>
 .ph{padding:150px var(--gut) 50px;position:relative}
 .ph h1{font-size:clamp(80px,17.5vw,330px);line-height:.78;letter-spacing:-.05em}
@@ -102,7 +102,8 @@
   .attrs div{padding:5px 0;font-size:9.5px;flex-direction:column;gap:2px}
   .attrs span:last-child{text-align:left}
   .attrs div:nth-child(2),.attrs div:nth-child(6),.attrs div:nth-child(7){display:none}
-  .thumbs{grid-template-columns:repeat(8,1fr);gap:3px}
+  .thumbs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 21px)/7.5);gap:3px;overflow-x:auto;scrollbar-width:none;padding:3px}
+  .thumbs::-webkit-scrollbar{display:none}
   .thumbs button{aspect-ratio:3/4}
   .cc-btns{margin-top:12px;gap:8px;flex-wrap:nowrap}
   .cc-btns .btn{flex:1;justify-content:center;height:42px;padding:0 10px;font-size:10px}
@@ -141,8 +142,8 @@
 </aside>
 
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="/assets/mb/site-data.js?v=59"></script>
-<script src="/assets/mb/mb.js?v=59"></script>
+<script src="/assets/mb/site-data.js?v=60"></script>
+<script src="/assets/mb/mb.js?v=60"></script>
 <script>
 const $=s=>document.querySelector(s);
 const CAT={femme:'Femmes',homme:'Hommes',enfant:'Enfants',duo:'Duo'};
@@ -152,14 +153,14 @@ $('#tot').textContent=M.length;
 
 $('#main').innerHTML=M.map(m=>`<button class="mc fade" data-slug="${m.slug}" data-k="${m.cat}"${m.new?' data-new="1"':''} data-cursor="Book">
   <div class="media"><img src="${A}${m.img}" alt="${m.name}, mannequin numérique Molto Bene" loading="lazy">${IA}${m.new?'<span class="nv">Nouveau</span>':''}
-    <div class="scrub">${m.book.slice(0,8).map((_,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div></div>
+    <div class="scrub">${m.book.map((_,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div></div>
   <div class="row"><span class="mono">${String(m.n).padStart(2,'0')}</span><b>${m.name}</b><span class="mono">${CAT1[m.cat]}</span></div>
   <span class="mono muted" style="display:block;margin-top:4px">${m.tag}</span></button>`).join('');
 observeReveals($('#main'));
 
 /* feuilleter le book au survol (position horizontale de la souris) */
 document.querySelectorAll('.mc').forEach(card=>{
-  const m=M.find(x=>x.slug===card.dataset.slug), b=m.book.slice(0,8), img=card.querySelector('img'), bars=card.querySelectorAll('.scrub i');
+  const m=M.find(x=>x.slug===card.dataset.slug), b=m.book, img=card.querySelector('img'), bars=card.querySelectorAll('.scrub i');
   b.forEach(f=>{const p=new Image(); card.addEventListener('mouseenter',()=>p.src=A+f,{once:true});});
   card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(); const j=Math.min(b.length-1,Math.floor((e.clientX-r.left)/r.width*b.length));
     if(img.dataset.j!=j){img.dataset.j=j; img.src=A+b[j]; bars.forEach((x,k)=>x.classList.toggle('on',k===j));}});
@@ -194,8 +195,9 @@ function openCC(slug){
   $('#ccname').textContent=m.name; fitName(); $('#ccsig').textContent=m.tag;
   $('#ccimg').innerHTML=`<img src="${A}${m.book[0]}" alt="${m.name}">${IA}`;
   $('#ccattrs').innerHTML=[['Catégorie',CAT1[m.cat]],['Type',m.type],['Signature',m.tag],['Statut',m.statut],['Book',String(m.book.length).padStart(2,'0')+' images'+(m.film?' · 1 film':'')],['Cast-lock','✓ Même visage, chaque saison'],['Droits à l\'image',m.droits||'Aucun, visage fictif']].map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('');
-  const th=m.film?[m.book[0],m.film,...m.book.slice(1,7)]:m.book.slice(0,8);
+  const th=m.film?[m.book[0],m.film,...m.book.slice(1)]:m.book; /* tout le book, comme sur la fiche complète */
   $('#ccth').innerHTML=th.map((f,j)=>`<button class="${j?'':'on'}${f===m.film?' vid':''}" data-f="${f}"${f===m.film?' aria-label="Voir le film"':''}><img src="${A}${f.replace('.mp4','.jpg')}" alt="" loading="lazy"></button>`).join('');
+  $('#ccth').scrollLeft=0;
   $('#cccta').href=`mailto:hello@moltobene.ai?subject=${encodeURIComponent('Casting Molto Bene : '+m.name)}`;
   $('#cccta').textContent=`Caster ${m.name} →`; $('#ccbook').href=`/modele/${m.slug}.html`;
   document.body.classList.add('open'); window.lenis&&lenis.stop();
